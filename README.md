@@ -40,6 +40,10 @@ The goal is to identify useful business insights using Python, SQL, and Power BI
 - The West region generated the highest sales and profit among the four regions.
 - Furniture generated more sales than Office Supplies but considerably less profit.
 
+### Dashboard Preview
+
+![Retail Sales Dashboard](dashboard/screenshots/retail_sales_dashboard.png)
+
 ## Dashboard
 The Power BI dashboard includes:
 - Total Sales
